@@ -330,6 +330,23 @@ button.chip{flex:0 1 auto;max-width:100%;padding-block:6px;text-align:left}
 /* letras do botão "Compartilhar este site" na mesma proporção */
 .canal .wrap .cc-site{font-size:16px}
 /* /letras-grandes */
+/* top5: até 15 notícias em destaque lado a lado, como no site de Minas (pedido do André em 2026-12-23); não remover */
+.top5{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}
+@media(min-width:1100px){.top5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.top5 article{padding:0;gap:0;overflow:hidden;position:relative}
+.top5 .capa{position:relative;aspect-ratio:4/5;background:linear-gradient(135deg,#4a2c6d,#7a1f2b)}
+.top5 .capa:not(:has(.foto)){aspect-ratio:16/9}
+.top5 .capa .foto{position:absolute;inset:0;margin:0;border-radius:0;aspect-ratio:auto}
+.top5 .n{position:absolute;top:8px;left:8px;z-index:1;background:#7a1f2b;color:#fff;font-weight:700;font-size:17px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.top5 .txt{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.top5 .tag{font-size:14px;text-decoration:none;color:var(--ink)!important;background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:1px 9px;align-self:flex-start}
+.top5 h3{font-size:18px;line-height:1.3;margin:0}
+.top5 h3 a{color:var(--ink);text-decoration:none}
+.top5 h3 a:hover{text-decoration:underline}
+.top5 .pq{font-size:16px;line-height:1.35;color:var(--soft);margin:0}
+.top5 .src{font-size:14px;margin-top:auto}
+@media (max-width:699px){.top5{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.top5 article{scroll-snap-align:start}}
+/* /top5 */
 </style>
 </head>
 <body>
@@ -404,6 +421,12 @@ document.querySelector(".cab .lupa").addEventListener("click",()=>setTimeout(()=
 
 <!-- ============ PRINCIPAIS DO DIA ============ -->
 <div id="hoje" class="div">
+  <!-- top5: "Em destaque", até 15 notícias lado a lado, como no site de Minas (pedido do André em 2026-12-23); não remover -->
+  <section class="s band" id="h-top5" style="padding-block:24px 8px"><div class="wrap">
+   <h2 class="sec">Em destaque</h2>
+   <div class="top5" id="h-top5list"></div>
+  </div></section>
+  <!-- /top5 -->
  <header class="hero band"><div class="wrap">
   <div>
    <p class="kick" id="h-kick">Principais do dia</p>
@@ -712,7 +735,7 @@ const EDICOES = [
   {"tag": "Dinheiro público", "titulo": "Orçamento de 2027 será de R$ 4,47 bilhões", "resumo": "São R$ 3,64 bilhões do orçamento fiscal e R$ 833 milhões da seguridade. Impostos da cidade devem render R$ 1,4 bilhão, e repasses, R$ 2,27 bilhões.", "angulo": "Metade do dinheiro vem de fora. Uma queda nos repasses do estado e da União aperta a cidade.", "fonte": "Câmara de Contagem", "url": "https://www.cmc.mg.gov.br/?p=30175", "data": "2026-12-16", "img": "https://www.cmc.mg.gov.br/wordpress/wp-content/uploads/2026/12/materia-orcamento-2027.png", "credito": "Câmara de Contagem"},
   {"tag": "Câmara", "titulo": "Isenção do IPTU passa a valer para quem tem mais de um imóvel residencial", "resumo": "O PLC 12/2026 isenta imóveis de até R$ 200.563,20 e perdoa a cobrança de 2026 nesses casos.", "angulo": "Alivia famílias com dois imóveis pequenos, como a casa dos pais no mesmo lote. A conta é uma arrecadação menor.", "fonte": "Câmara de Contagem", "url": "https://www.cmc.mg.gov.br/?p=30171", "data": "2026-12-15", "img": "https://www.cmc.mg.gov.br/wordpress/wp-content/uploads/2026/12/Imposto-Predial-em-Miniatura-e1797364854149.png", "credito": "Câmara de Contagem"},
   {"tag": "Dinheiro público", "titulo": "Empréstimo de R$ 174 milhões vai comprar 159 ônibus", "resumo": "O projeto 21/2026 foi aprovado por unanimidade no segundo turno, depois de acordo no Tribunal de Contas. Segundo Daniel do Irineu (PSB), a dívida com o transporte cai de cerca de R$ 300 milhões para R$ 170 milhões.", "angulo": "A frota passa a ser da cidade, e a dívida também. O prazo e os juros dizem se o negócio compensa.", "fonte": "Câmara de Contagem", "url": "https://www.cmc.mg.gov.br/?p=30113", "data": "2026-12-04", "img": "https://www.cmc.mg.gov.br/wordpress/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-18.24.26.jpeg", "credito": "Câmara de Contagem"},
-  {"tag": "Câmara", "titulo": "Concursos podem reservar 30% das vagas para cotas", "resumo": "O projeto 146/2026, de Moara Saboia (PT), amplia a reserva, hoje de 20%: 25% para pretos e pardos, 2% para indígenas, 2% para quilombolas e 1% para ciganos. Falta a sanção do prefeito.", "angulo": "É o mesmo percentual da lei federal de 2025.", "fonte": "Câmara de Contagem", "url": "https://www.cmc.mg.gov.br/?p=30178", "data": "2026-12-17"},
+  {"tag": "Câmara", "titulo": "Concursos podem reservar 30% das vagas para cotas", "resumo": "O projeto 146/2026, de Moara Saboia (PT), amplia a reserva, hoje de 20%: 25% para pretos e pardos, 2% para indígenas, 2% para quilombolas e 1% para ciganos. Falta a sanção do prefeito.", "angulo": "É o mesmo percentual da lei federal de 2025.", "fonte": "Câmara de Contagem", "url": "https://www.cmc.mg.gov.br/?p=30178", "data": "2026-12-17", "img": "https://www.cmc.mg.gov.br/wordpress/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-12.42.03.jpeg"},
   {"tag": "Serviços e obras", "titulo": "Secretária apresenta balanço da Saúde aos vereadores", "resumo": "Taciana Malheiros prestou contas na Câmara em 10/12.", "angulo": "A audiência é obrigatória e é a hora de cobrar fila e falta de remédio.", "fonte": "Câmara de Contagem", "url": "https://www.cmc.mg.gov.br/?p=30161", "data": "2026-12-10", "img": "https://www.cmc.mg.gov.br/wordpress/wp-content/uploads/2026/12/capa-materia-sec-saude.jpeg", "credito": "Câmara de Contagem"},
   {"tag": "Prefeitura", "titulo": "Prefeito vai comandar consórcio de saúde de 123 cidades", "resumo": "Ricardo Faria venceu a eleição do Icismep por 71 a 36 em 30/11.", "angulo": "O consórcio compra e contrata para as cidades associadas. Quem o preside ganha peso político na região.", "fonte": "O Fator", "url": "https://ofator.com.br/informacao/prefeito-de-contagem-vence-eleicao-de-consorcio-de-saude-com-123-municipios/", "data": "2026-11-30"}
  ]}
@@ -802,6 +825,26 @@ const VIDEOS = [
  const INICIO = "hoje"; /* aba que abre quando o link não tem # */
  let ed = 0, tag = "Todas", eixo = "Todos";
 
+ /* ---------- em destaque (top5) ---------- */
+ const TOP = 15; /* quantas notícias cabem em "Em destaque" */
+ const ABA_TAG = {"Câmara":"camara", "Prefeitura":"prefeitura", "Serviços e obras":"prefeitura", "Dinheiro público":"dinheiro", "Demandas da população":"demandas", "Apuração própria":"apuracao"};
+ function emDestaque(){
+  /* Primeiro as notícias da edição; depois, da mais nova para a mais antiga, as das edições anteriores e da apuração própria dos últimos 30 dias, sem repetir link. */
+  const E = EDICOES[ed], T = [...E.itens], limite = +dia(E.data) - 30 * 864e5, vistos = new Set(T.map(i => i.url));
+  const outras = [...EDICOES.slice(ed + 1).flatMap(x => x.itens), ...CIDADE.apuracao.itens.map(i => ({...i, tag:"Apuração própria", fonte:i.doc, angulo:i.porque}))]
+   .filter(i => +dia(i.data) >= limite && i.data <= E.data).sort((x, y) => x.data < y.data ? 1 : x.data > y.data ? -1 : 0);
+  for (const i of outras) if (!vistos.has(i.url)) { vistos.add(i.url); T.push(i); }
+  $("h-top5list").innerHTML = T.slice(0, TOP).map((i, n) => `<article>
+   <div class="capa"><span class="n">${n + 1}</span>${foto(i)}</div>
+   <div class="txt">
+    ${ABA_TAG[i.tag] ? `<a class="tag" href="#${ABA_TAG[i.tag]}">${esc(i.tag)}</a>` : `<span class="tag">${esc(i.tag)}</span>`}
+    <h3>${a(i.url, i.titulo)}</h3>
+    ${i.angulo ? `<p class="pq">${esc(i.angulo)}</p>` : ""}
+    <span class="src">${esc(i.fonte)} · ${esc(curta(i.data))}</span>
+   </div>
+  </article>`).join("");
+  $("h-top5").hidden = !T.length;
+ }
  /* ---------- principais do dia ---------- */
  function principais(){
   const E = EDICOES[ed];
@@ -1044,10 +1087,10 @@ const VIDEOS = [
  document.addEventListener("click", ev => { const b = ev.target.closest("[data-aba]"); if (b) location.hash = "#" + b.dataset.aba; });
  $("a-eixos").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { eixo = b.dataset.t; apuracao(); } });
  document.addEventListener("click", ev => { const b = ev.target.closest("[data-go]"); if (b) $(b.dataset.go)?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); });
- $("eds").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { ed = +b.dataset.e; tag = "Todas"; principais(); arquivo(); location.hash = "#hoje"; scrollTo({top:0}); } });
+ $("eds").addEventListener("click", ev => { const b = ev.target.closest("button"); if (b) { ed = +b.dataset.e; tag = "Todas"; principais(); emDestaque(); arquivo(); location.hash = "#hoje"; scrollTo({top:0}); } });
  $("q").addEventListener("input", busca);
  addEventListener("load", () => { if (location.hash) scrollTo({top:0}); });
- rota(); principais(); apuracao(); camara(); vereadores(); cidade(); secretarias(); dinheiro(); videos(); arquivo(); busca();
+ rota(); principais(); emDestaque(); apuracao(); camara(); vereadores(); cidade(); secretarias(); dinheiro(); videos(); arquivo(); busca();
 }
 </script>
 <!-- compartilhar: botão de compartilhar em cada notícia e informação (pedido do André, 2026-12-22); não remover -->
