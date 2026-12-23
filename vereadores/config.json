@@ -1,0 +1,42 @@
+{
+ "cidade": "Contagem",
+ "sapl": "https://sapl.contagem.mg.leg.br/",
+ "legislatura": 20,
+ "cadeiras": 25,
+ "derruba": 13,
+ "votos": false,
+ "autor_parlamentar": 2,
+ "projetos": {
+  "9": "PL",
+  "5": "PL Complementar",
+  "14": "Emenda à Lei Orgânica",
+  "1": "PL do Executivo",
+  "10": "PL Complementar do Executivo",
+  "25": "Emenda à Lei Orgânica do Executivo"
+ },
+ "executivo": [
+  1,
+  10,
+  25
+ ],
+ "veto": [
+  11,
+  12
+ ],
+ "outras": {
+  "eme": [
+   18,
+   19
+  ],
+  "ind": [
+   8
+  ],
+  "moc": [
+   7
+  ],
+  "req": [
+   3
+  ]
+ },
+ "paralelo": 2
+}
