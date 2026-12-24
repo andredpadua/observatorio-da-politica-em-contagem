@@ -1,6 +1,18 @@
 {
  "nomes": {},
- "partidos": {},
+ "partidos": {
+  "187": "União",
+  "1": "União",
+  "2": "Solidariedade",
+  "177": "Republicanos",
+  "176": "Mobiliza",
+  "56": "Republicanos",
+  "191": "União",
+  "178": "Rede",
+  "31": "Agir",
+  "186": "União",
+  "189": "Mobiliza"
+ },
  "bios": {},
  "fora": {
   "187": "Licenciado para a Secretaria de Esportes e Lazer",
