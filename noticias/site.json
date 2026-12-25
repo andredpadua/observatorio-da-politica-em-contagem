@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Contagem",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-contagem/",
+ "de": "de Contagem",
+ "dados": "CIDADE",
+ "materia": "https://sapl.contagem.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Contagem",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
