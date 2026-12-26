@@ -11,6 +11,7 @@ const BOLSO = {
   {"rotulo": "Gasolina comum, o litro", "valor": "R$ 6,42", "detalhe": "Preço médio na pesquisa da Agência Nacional do Petróleo.", "fonte": "ANP, via Tecnovix", "url": "https://tecnovix.com.br/dados/gasolina/mg", "periodo": "29/11 a 5/12/2026"}
  ],
  "agenda": [
+  {"data": "2026-12-30", "rotulo": "30 dez 2026", "evento": "Último dia para quitar dívida de ISS e taxas municipais sem multa nem juros. O IPTU não entra.", "fonte": "Prefeitura de Contagem", "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85276/concilia-contagem-contribuinte-tem-ate-o-dia-3012-para-regularizar-dividas-com-taxas-e-juros-zero"},
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
   {"data": "2027-01-22", "rotulo": "22 jan 2027", "evento": "Conta de água e esgoto da Copasa sobe 7,74%, em média.", "fonte": "Arsae-MG", "url": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/243_2026_aprova_reajuste_anual_copasa_2026_2027.pdf"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}

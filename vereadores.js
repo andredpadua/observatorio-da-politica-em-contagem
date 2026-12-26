@@ -1,6 +1,6 @@
 /* Gerado por vereadores/gerar.py com dados do SAPL da Câmara de Contagem. Não edite à mão. */
 const PERFIS = {
-"atualizado":"2026-12-24",
+"atualizado":"2026-12-26",
 "fonte":"Sistema da Câmara (SAPL)",
 "fonteUrl":"https://sapl.contagem.mg.leg.br/",
 "materia":"https://sapl.contagem.mg.leg.br/materia/",
