@@ -574,5 +574,50 @@
   },
   "fatos": [],
   "previa": "1-1vdpn5o"
+ },
+ {
+  "endereco": "feira-de-reveillon-fecha-rua-em-nova-contagem-na-quinta",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Feira de Réveillon fecha rua em Nova Contagem na quinta",
+   "resumo": "A Rua Ápio Cardoso fica interditada em 31 de dezembro, das 7h às 16h, entre a Rua VP-1 e a Praça do ABC.",
+   "angulo": "Quem passa de carro pelo trecho deve procurar outro caminho nesse horário.",
+   "fonte": "Prefeitura de Contagem",
+   "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85305/mudancas-no-transito-durante-as-feiras-especiais-de-natal-em-contagem",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Feiras especiais de fim de ano, com desvio no trânsito.",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85305/mudancas-no-transito-durante-as-feiras-especiais-de-natal-em-contagem"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-22",
+    "texto": "Feiras de Natal mudam o trânsito",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85305/mudancas-no-transito-durante-as-feiras-especiais-de-natal-em-contagem"
+   }
+  ],
+  "previa": "1-gzluy9"
+ },
+ {
+  "endereco": "bancos-fecham-de-quinta-ate-domingo",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Bancos fecham de quinta até domingo",
+   "resumo": "As agências não abrem de 31 de dezembro a 3 de janeiro. O atendimento presencial volta na segunda, dia 4. O Pix funciona todos os dias.",
+   "angulo": "Quarta, dia 30, é o último dia do ano para resolver algo no balcão.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/brasil/bancos-terao-horario-especial-no-fim-de-ano-veja-quando-as-agencias-abrem-e-fecham/",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1rzlnzd"
  }
 ]
