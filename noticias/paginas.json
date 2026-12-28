@@ -565,12 +565,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 165,3 milhões em compras",
-   "resumo": "Foram 36 licitações e contratações de 7/11 a 27/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
+   "resumo": "Foram 36 licitações e contratações de 8/11 a 28/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
    "porque": "Boa parte é registro de preço: um teto, que pode não ser gasto inteiro.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715508000131",
    "docs": [],
-   "data": "2026-12-27"
+   "data": "2026-12-28"
   },
   "fatos": [],
   "previa": "1-1vdpn5o"
@@ -619,5 +619,92 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-1rzlnzd"
+ },
+ {
+  "endereco": "emendas-de-vereadores-somam-r-36-2-milhoes-em-2027",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Emendas de vereadores somam R$ 36,2 milhões em 2027",
+   "resumo": "São 61 emendas impositivas, que a Prefeitura é obrigada a cumprir. Metade vai para a saúde. Os vereadores também puseram mais R$ 700 mil nos Conselhos Tutelares, que passam a ter cerca de R$ 1 milhão.",
+   "angulo": "O orçamento ainda depende da sanção do prefeito Ricardo Faria (PSD). O IPTU deve render R$ 531,5 milhões.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21265/16/orcamento-de-contagem-aprovado-r-45-bilhoes/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-4qaod5"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-amanha-as-23h59",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até amanhã, às 23h59",
+   "resumo": "O Inmet prorrogou o aviso, que terminaria hoje às 18h. As temperaturas estão até 5°C acima da média.",
+   "angulo": "Idosos, crianças e doentes crônicos correm mais risco. A Defesa Civil atende pelo 199.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21266/3/calor-extremo-contagem-segue-em-alerta-vermelho-ate-terca-feira-29/",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta vermelho de calor, às 23h59.",
+    "url": "https://www.diariodecontagem.com.br/Materia/21266/3/calor-extremo-contagem-segue-em-alerta-vermelho-ate-terca-feira-29/"
+   }
+  ],
+  "previa": "1-16lej9s"
+ },
+ {
+  "endereco": "fernao-dias-volta-do-natal-hoje-e-obras-ate-quarta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fernão Dias: volta do Natal hoje e obras até quarta",
+   "resumo": "A concessionária espera 302,8 mil veículos hoje, com mais movimento das 6h às 12h e das 15h às 17h. De hoje a 30/12 há reparo de asfalto entre Contagem e Extrema, com interdições pontuais.",
+   "angulo": "As obras voltam no mesmo dia do retorno do feriado.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/21/vai-viajar-veja-horarios-de-maior-movimento-na-br-381-que-deve-receber-602-mil-veiculos-no-natal",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1lu4d6q"
+ },
+ {
+  "endereco": "servidor-pode-ter-curso-para-atender-vitima-de-violencia",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Servidor pode ter curso para atender vítima de violência",
+   "resumo": "Os vereadores aprovaram por unanimidade o projeto de Adriana Souza (PT). Ele prevê cursos para que servidores reconheçam casos de violência contra a mulher e orientem quem pede ajuda.",
+   "angulo": "O texto permite os cursos, mas não obriga a Prefeitura a fazê-los. Falta a sanção.",
+   "fonte": "Câmara de Contagem",
+   "url": "https://www.cmc.mg.gov.br/?p=30182",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1dax1iv"
+ },
+ {
+  "endereco": "praca-dos-trabalhadores-tera-obra-de-r-412-mil",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Praça dos Trabalhadores terá obra de R$ 412 mil",
+   "resumo": "O prefeito autorizou o início da reforma na Cidade Industrial. Estão previstos piso novo, bancos, lixeiras, canteiros, iluminação e um monumento aos trabalhadores.",
+   "angulo": "A obra foi escolhida pelo conselho da região. A Prefeitura não informou o prazo.",
+   "fonte": "Prefeitura de Contagem",
+   "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85285/praca-dos-trabalhadores-na-cidade-industrial-sera-revitalizada/",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-z6gpd8"
  }
 ]
