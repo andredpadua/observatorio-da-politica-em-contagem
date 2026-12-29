@@ -565,12 +565,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 165,3 milhões em compras",
-   "resumo": "Foram 36 licitações e contratações de 8/11 a 28/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
+   "resumo": "Foram 36 licitações e contratações de 9/11 a 29/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
    "porque": "Boa parte é registro de preço: um teto, que pode não ser gasto inteiro.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715508000131",
    "docs": [],
-   "data": "2026-12-28"
+   "data": "2026-12-29"
   },
   "fatos": [],
   "previa": "1-1vdpn5o"
@@ -738,5 +738,145 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-365esg"
+ },
+ {
+  "endereco": "rodoanel-pode-ter-licenca-analisada-por-trecho",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Rodoanel pode ter licença analisada por trecho",
+   "resumo": "O presidente do TRF-6 suspendeu parte da sentença de 9/12. O estado volta a avaliar as Alças Norte e Oeste antes do fim da consulta às comunidades, se provar que cada trecho não as afeta.",
+   "angulo": "A obra continua sem autorização para começar. A Procuradoria de Contagem representa os municípios na conciliação de 12 de janeiro.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/trf-6-derruba-trava-geral-a-licencas-do-rodoanel-mas-mantem-consulta-a-comunidades-tradicionais/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-12",
+    "texto": "Audiência de conciliação sobre o Rodoanel no TRF-6, às 14h30.",
+    "url": "https://ofator.com.br/informacao/trf-6-derruba-trava-geral-a-licencas-do-rodoanel-mas-mantem-consulta-a-comunidades-tradicionais/"
+   }
+  ],
+  "previa": "1-1hn2225"
+ },
+ {
+  "endereco": "onibus-metropolitano-sobe-7-88-em-9-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus metropolitano sobe 7,88% em 9 de janeiro",
+   "resumo": "O reajuste foi definido pelo governo do estado. A menor tarifa passa a ser de R$ 6,60.",
+   "angulo": "O sistema metropolitano responde por 70% do transporte público na cidade, segundo o prefeito Ricardo Faria (PSD).",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/29/passagens-de-onibus-da-grande-bh-sobem-7-88-em-9-de-janeiro-veja-novos-precos",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-09",
+    "texto": "Passagens dos ônibus metropolitanos sobem 7,88%.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/29/passagens-de-onibus-da-grande-bh-sobem-7-88-em-9-de-janeiro-veja-novos-precos"
+   }
+  ],
+  "previa": "1-1nwhwpo"
+ },
+ {
+  "endereco": "prefeito-quer-discutir-passagem-integrada-com-cleitinho",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeito quer discutir passagem integrada com Cleitinho",
+   "resumo": "Faria chama de vergonhoso o modelo em que o passageiro precisa de cartões diferentes para trocar de cidade. Ele quer levar o tema ao governador eleito.",
+   "angulo": "O principal problema, segundo ele, é quem paga a conta. O município controla só 30% das linhas.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/29/prefeito-de-contagem-quer-conversar-com-cleitinho-sobre-transporte-metropolitano-tenho-esperanca",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1alb6pd"
+ },
+ {
+  "endereco": "faria-responde-a-damiao-sobre-pacientes-atendidos-em-bh",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Faria responde a Damião sobre pacientes atendidos em BH",
+   "resumo": "O prefeito disse que atender gente de fora não é favor e que 35% dos pacientes da UPA Industrial moram na capital. Ele defende cobrar mais dinheiro do estado e da União.",
+   "angulo": "Contagem aplica cerca de R$ 1,1 bilhão em saúde, ou 25% da arrecadação, pelas contas do prefeito. O mínimo na lei é 15%.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/29/prefeito-rebate-damiao-e-diz-que-bh-nao-faz-favor-ao-atender-pacientes-de-contagem",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-klvzwe"
+ },
+ {
+  "endereco": "pedro-amaral-assume-a-chefia-de-gabinete",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Pedro Amaral assume a chefia de gabinete",
+   "resumo": "Ele deixa a Secretaria-Geral, que fica com Marco Túlio Freitas, até então no Desenvolvimento Urbano. André Teixeira sai para a equipe da senadora eleita Marília Campos (PT).",
+   "angulo": "A troca abre a vaga de Desenvolvimento Urbano, pasta que cuida das regras de construção na cidade.",
+   "fonte": "Rede 98",
+   "url": "https://rede98.com.br/noticias/politica/prefeito-de-contagem-anuncia-mudancas-no-primeiro-escalaoapos-saida-de-chefe-de-gabinete/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-28",
+    "texto": "Troca na chefia de gabinete",
+    "url": "https://rede98.com.br/noticias/politica/prefeito-de-contagem-anuncia-mudancas-no-primeiro-escalaoapos-saida-de-chefe-de-gabinete/"
+   }
+  ],
+  "previa": "1-2ubvnc"
+ },
+ {
+  "endereco": "fernao-dias-saida-para-o-feriado-e-mais-cheia-amanha",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fernão Dias: saída para o feriado é mais cheia amanhã",
+   "resumo": "A concessionária espera 250 mil veículos na quarta, com pico das 6h às 12h e das 15h às 19h. A volta pesa no domingo, das 8h às 17h, e na segunda, das 6h às 17h.",
+   "angulo": "Obras que fecham faixa ficam suspensas nos horários de maior movimento.",
+   "fonte": "Por Dentro de Minas",
+   "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/rodovia-fernao-dias-natal-ano-novo-dias-horarios-maior-movimento/",
+   "data": "2026-12-18"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Dia de maior movimento na saída do feriado pela Fernão Dias.",
+    "url": "https://pordentrodeminas.com.br/noticias/gerais/2026/12/rodovia-fernao-dias-natal-ano-novo-dias-horarios-maior-movimento/"
+   }
+  ],
+  "previa": "1-16hmccr"
+ },
+ {
+  "endereco": "ex-prefeito-e-psdb-sao-condenados-a-pagar-divida-de-campanha",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Ex-prefeito e PSDB são condenados a pagar dívida de campanha",
+   "resumo": "A Justiça mandou Alex de Freitas (hoje no Avante) e o diretório municipal pagarem R$ 53,8 mil por material de carro de som usado em 2016. Cabe recurso.",
+   "angulo": "A defesa disse que o pagamento parou por divergência nos documentos da empresa. O juiz não aceitou o argumento.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/justica-condena-ex-prefeito-e-psdb-de-contagem-a-pagar-divida-de-campanha-eleitoral/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-nj5g3v"
  }
 ]
