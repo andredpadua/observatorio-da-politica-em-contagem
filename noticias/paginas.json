@@ -1007,5 +1007,28 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-1vhb72u"
+ },
+ {
+  "endereco": "hospital-municipal-reforma-uma-enfermaria-de-cada-vez",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Hospital Municipal reforma uma enfermaria de cada vez",
+   "resumo": "A enfermaria 8 já foi entregue, e cada uma leva cerca de 15 dias. O gasto é de cerca de R$ 5 mil por enfermaria, com equipe própria. O plano inclui o Centro Materno Infantil e as UPAs.",
+   "angulo": "Fechar uma enfermaria por vez é o que permite manter o número de leitos, segundo a Prefeitura.",
+   "fonte": "Prefeitura de Contagem",
+   "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85318/reforma-das-enfermarias-do-hmc-avanca-sem-impacto-na-oferta-de-leitos",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Obras no Hospital Municipal",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85318/reforma-das-enfermarias-do-hmc-avanca-sem-impacto-na-oferta-de-leitos"
+   }
+  ],
+  "previa": "1-3c3mjt"
  }
 ]
