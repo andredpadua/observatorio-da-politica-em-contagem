@@ -565,12 +565,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 165,3 milhões em compras",
-   "resumo": "Foram 36 licitações e contratações de 9/11 a 29/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
+   "resumo": "Foram 37 licitações e contratações de 10/11 a 30/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
    "porque": "Boa parte é registro de preço: um teto, que pode não ser gasto inteiro.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715508000131",
    "docs": [],
-   "data": "2026-12-29"
+   "data": "2026-12-30"
   },
   "fatos": [],
   "previa": "1-1vdpn5o"
@@ -894,5 +894,118 @@
   "edicao_de": "2026-12-29",
   "fatos": [],
   "previa": "1-1440v15"
+ },
+ {
+  "endereco": "passagem-municipal-vai-de-r-6-75-para-r-7-25",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Passagem municipal vai de R$ 6,75 para R$ 7,25",
+   "resumo": "O aumento de 7,41% vale a partir de 1º de janeiro. O Conselho Municipal de Transportes tinha aprovado R$ 7,35, e as empresas pediam R$ 7,95.",
+   "angulo": "Quem faz 44 viagens por mês gasta R$ 22 a mais (cálculo do observatório). Os salários são o maior peso na conta, com 42,29% do custo.",
+   "fonte": "Prefeitura de Contagem",
+   "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85316/tarifa-de-onibus-em-contagem-sera-de-r-725-a-partir-de-1-de-janeiro",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Passagem dos ônibus municipais sobe para R$ 7,25. Horário de domingo e sem coleta de lixo.",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85316/tarifa-de-onibus-em-contagem-sera-de-r-725-a-partir-de-1-de-janeiro"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Passagem a R$ 7,25",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85316/tarifa-de-onibus-em-contagem-sera-de-r-725-a-partir-de-1-de-janeiro"
+   }
+  ],
+  "previa": "1-1va75ll"
+ },
+ {
+  "endereco": "mp-ve-indicio-de-sobrepreco-no-leite-em-po-da-merenda",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "MP vê indício de sobrepreço no leite em pó da merenda",
+   "resumo": "Parecer técnico do Ministério Público aponta R$ 1,96 milhão pago a mais. O quilo saiu a R$ 51,02, e a mediana pesquisada foi de R$ 31,94. O contrato é de R$ 6,2 milhões.",
+   "angulo": "A Prefeitura diz que seguiu as regras da merenda, consultou 63 cooperativas e que o TCU arquivou o caso. O Conselho Superior do Ministério Público ainda vai julgar um recurso contra o arquivamento.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/mpmg-suspeita-de-sobrepreco-de-quase-r-2-milhoes-na-compra-de-leite-em-po-em-contagem/",
+   "data": "2026-12-17"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1p2dpac"
+ },
+ {
+  "endereco": "o-que-funciona-em-contagem-no-ano-novo",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "O que funciona em Contagem no Ano-Novo",
+   "resumo": "UPAs, SAMU, hospital e maternidade não fecham. Postos e salas de vacina param. A coleta de lixo funciona em 31 de dezembro e não passa em 1º de janeiro.",
+   "angulo": "Os ônibus rodam com horário de sábado no dia 31 e de domingo no dia 1º. Os parques fecham nos dois dias e reabrem em 2 e 3 de janeiro.",
+   "fonte": "Prefeitura de Contagem",
+   "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85315/confira-o-funcionamento-dos-servicos-municipais-durante-o-feriado-de-ano-novo",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Ônibus municipais com horário de sábado. Há coleta de lixo.",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85315/confira-o-funcionamento-dos-servicos-municipais-durante-o-feriado-de-ano-novo"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Serviços no Ano-Novo",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85315/confira-o-funcionamento-dos-servicos-municipais-durante-o-feriado-de-ano-novo"
+   }
+  ],
+  "previa": "1-glapfg"
+ },
+ {
+  "endereco": "quatro-campos-de-futebol-recebem-r-12-1-milhoes",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Quatro campos de futebol recebem R$ 12,1 milhões",
+   "resumo": "O campo do Vila Nova foi entregue em novembro. Estrelinha, Recanto da Pampulha e Retiro têm entrega prevista para o primeiro semestre de 2027.",
+   "angulo": "São em média R$ 3 milhões por campo (cálculo do observatório). Três dos quatro ainda estão em obra.",
+   "fonte": "Prefeitura de Contagem",
+   "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85317/opcoes-de-lazer-contagem-investe-na-revitalizacao-de-campos-de-futebol",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Campos de futebol",
+    "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/85317/opcoes-de-lazer-contagem-investe-na-revitalizacao-de-campos-de-futebol"
+   }
+  ],
+  "previa": "1-16xr5jg"
+ },
+ {
+  "endereco": "br-040-tem-obras-no-trecho-de-contagem-nesta-semana",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-040 tem obras no trecho de Contagem nesta semana",
+   "resumo": "A Via Cristais trabalha no asfalto e na pintura dos km 520 e 524 e no asfalto e na sinalização dos km 528 e 531.",
+   "angulo": "A programação vai até o fim do ano e pega a saída para o feriado. Vale reservar mais tempo para a viagem.",
+   "fonte": "SeteLagoas.com.br",
+   "url": "https://setelagoas.com.br/noticias/regiao/294520-via-cristais-divulga-cronograma-de-obras-na-br-040-na-ultima-semana-do-ano/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1vhb72u"
  }
 ]
