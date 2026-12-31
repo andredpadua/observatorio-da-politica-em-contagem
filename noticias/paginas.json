@@ -1030,5 +1030,138 @@
    }
   ],
   "previa": "1-3c3mjt"
+ },
+ {
+  "endereco": "r-19-5-milhoes-para-50-trabalhadores-de-apoio-a-fiscalizacao",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "R$ 19,5 milhões para 50 trabalhadores de apoio à fiscalização",
+   "resumo": "A Prefeitura contratou a MGS, empresa do governo de Minas, por dispensa de licitação. São 48 agentes de campo e dois supervisores, por 60 meses.",
+   "angulo": "Cada agente sai por R$ 6.372 ao mês, em cálculo do observatório. O valor cobre o contrato inteiro, e não só o salário.",
+   "fonte": "Compras públicas (PNCP)",
+   "url": "https://pncp.gov.br/app/editais/18715508000131/2026/220",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Apoio à fiscalização de posturas custará R$ 325,2 mil por mês",
+   "resumo": "O contrato soma R$ 19.514.016,00 em 60 meses. Os 48 agentes de campo respondem por R$ 18,35 milhões, e os dois supervisores, por R$ 1,16 milhão. O valor mensal é cálculo do observatório.",
+   "porque": "A lei permite contratar sem disputa órgão ou empresa pública criada para prestar o serviço. O termo publicado tem uma página e não traz comparação de preços.",
+   "doc": "Dispensa 15/2026 no PNCP",
+   "url": "https://pncp.gov.br/app/editais/18715508000131/2026/220",
+   "docs": [],
+   "data": "2026-12-30"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Contrato com a MGS",
+    "url": "https://pncp.gov.br/app/editais/18715508000131/2026/220"
+   }
+  ],
+  "previa": "1-16deuh2"
+ },
+ {
+  "endereco": "estacao-rio-nilo-fecha-as-8h-e-muda-nove-linhas",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Estação Rio Nilo fecha às 8h e muda nove linhas",
+   "resumo": "A obra na Avenida Rio Nilo deve durar até domingo, dia 3. Mudam as linhas 001A, 001B, 002A, 002B, 102, 305A, 305B, 402A e 810.",
+   "angulo": "Os pontos provisórios ficam na Rua Rio Mantiqueira, ao lado da estação, e na Rua Rio Pium-I, 27.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21287/3/estacao-rio-nilo-fecha-quinta-feira-3112-e-nove-linhas-mudam-em-contagem/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Estação Rio Nilo fecha às 8h, com reabertura prevista para domingo, dia 3.",
+    "url": "https://www.diariodecontagem.com.br/Materia/21287/3/estacao-rio-nilo-fecha-quinta-feira-3112-e-nove-linhas-mudam-em-contagem/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Estação Rio Nilo fechada",
+    "url": "https://www.diariodecontagem.com.br/Materia/21287/3/estacao-rio-nilo-fecha-quinta-feira-3112-e-nove-linhas-mudam-em-contagem/"
+   }
+  ],
+  "previa": "1-1l0s9bu"
+ },
+ {
+  "endereco": "sindicato-cobra-mais-nomeacoes-na-educacao",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Sindicato cobra mais nomeações na Educação",
+   "resumo": "O Sind-UTE defende chamar mais aprovados para reduzir os contratos temporários. Dos 252 pedagogos aprovados, 48 serão nomeados para 2027.",
+   "angulo": "O secretário Lindomar Diamantino promete nomear concursados todos os anos. A secretaria afirma ter pedagogos suficientes.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21292/8/retrospectiva-2026-sind-ute-cobra-nomeacoes-e-secretario-promete-nomear-concursados-todos-os-anos/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1nf9kk8"
+ },
+ {
+  "endereco": "nova-contagem-segue-sob-monitoramento-por-falta-de-agua",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Nova Contagem segue sob monitoramento por falta de água",
+   "resumo": "A Copasa faz manobras na rede e reforça a operação na região. A empresa não deu prazo para o fim do monitoramento.",
+   "angulo": "Sem data, o morador não sabe quando a situação se normaliza. O registro da falta de água ajuda a cobrar a Copasa e a Arsae-MG.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/com-producao-recorde-de-agua-tratada-copasa-intensifica-acoes-para-melhorar-o-abastecimento-na-grande-bh/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-19gluso"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-a-noite",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado à noite",
+   "resumo": "O Inmet prorrogou o aviso, que terminaria ontem, até as 23h59 de 2 de janeiro. A temperatura deve começar a cair no domingo, com a volta da chuva.",
+   "angulo": "O calor é perigoso para idosos, crianças e quem trabalha na rua. Tontura, náusea e dor de cabeça forte pedem atendimento.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta vermelho de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+   }
+  ],
+  "previa": "1-5ho3hr"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-192-2-milhoes-em-compras",
+  "publicada": "2026-12-31",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 192,2 milhões em compras",
+   "resumo": "Foram 37 licitações e contratações de 11/11 a 31/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
+   "porque": "Boa parte é registro de preço: um teto, que pode não ser gasto inteiro.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715508000131",
+   "docs": [],
+   "data": "2026-12-31"
+  },
+  "fatos": [],
+  "previa": "1-xb4uqz"
  }
 ]
