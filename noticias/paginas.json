@@ -1218,5 +1218,60 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-gmp2m1"
+ },
+ {
+  "endereco": "lei-preve-onibus-metropolitano-de-graca-aos-domingos",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lei prevê ônibus metropolitano de graça aos domingos",
+   "resumo": "A Lei 26.146, assinada pelo governador Mateus Simões (PSD), vale para as linhas entre cidades da Grande BH, aos domingos e feriados nacionais. Também cria passe livre para estudantes da rede estadual e universitários de baixa renda que estudam em outro município.",
+   "angulo": "A passagem continua sendo cobrada. Falta regulamentar a lei, e o orçamento do Estado para 2027 não prevê o gasto. As linhas que rodam só dentro de Contagem, a R$ 7,25, ficam de fora.",
+   "fonte": "Diário do Transporte",
+   "url": "https://diariodotransporte.com.br/2026/12/31/minas-gerais-sanciona-tarifa-zero-aos-domingos-e-feriados-e-passe-livre-estudantil-nos-transportes-metropolitanos/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1w5u186"
+ },
+ {
+  "endereco": "dois-suplentes-entram-na-camara-em-fevereiro",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Dois suplentes entram na Câmara em fevereiro",
+   "resumo": "Renata Lima (PCdoB) fica com a cadeira de Adriana Souza (PT), e Lucas Guedes (PL), com a de Pedro Luiz (PL). Os dois vereadores foram eleitos deputados estaduais e tomam posse na Assembleia em 1º de fevereiro.",
+   "angulo": "As vagas continuam nos mesmos grupos políticos: a federação do PT e o PL.",
+   "fonte": "Plox",
+   "url": "https://plox.com.br/noticia/01/01/2027/eleicao-dez-vereadores-almg-muda-camaras-seis-cidades-minas",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-01",
+    "texto": "Adriana Souza (PT) e Pedro Luiz (PL) tomam posse na Assembleia e abrem duas vagas na Câmara.",
+    "url": "https://plox.com.br/noticia/01/01/2027/eleicao-dez-vereadores-almg-muda-camaras-seis-cidades-minas"
+   }
+  ],
+  "previa": "1-dul2bm"
+ },
+ {
+  "endereco": "onibus-municipal-bate-em-caminhao-parado-no-kennedy",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus municipal bate em caminhão parado no Kennedy",
+   "resumo": "Foi na manhã de quinta (31), na Avenida das Américas. Três pessoas receberam atendimento do Samu. Testemunhas disseram à Transcon que o motorista passou mal e perdeu o controle.",
+   "angulo": "O estado de saúde dos três não foi divulgado. Falta saber se a empresa acompanha a saúde dos motoristas.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/31/motorista-passa-mal-perde-controle-de-onibus-e-bate-em-caminhao-estacionado-em-contagem",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-hw9u4o"
  }
 ]
