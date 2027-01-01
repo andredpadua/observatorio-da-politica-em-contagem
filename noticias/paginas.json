@@ -1154,14 +1154,69 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 192,2 milhões em compras",
-   "resumo": "Foram 37 licitações e contratações de 11/11 a 31/12. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
+   "resumo": "Foram 37 licitações e contratações de 12/11 a 1º/1. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
    "porque": "Boa parte é registro de preço: um teto, que pode não ser gasto inteiro.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715508000131",
    "docs": [],
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   },
   "fatos": [],
   "previa": "1-xb4uqz"
+ },
+ {
+  "endereco": "ricardo-faria-comeca-a-presidir-o-icismep",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Ricardo Faria começa a presidir o Icismep",
+   "resumo": "O consórcio reúne 125 municípios e atende cerca de 5 milhões de pessoas. Faria foi eleito com 71 votos, contra 36 de Daniel Reis (PP), prefeito de Piedade dos Gerais.",
+   "angulo": "O Icismep compra e contrata serviços de saúde em nome das cidades. Vale acompanhar quanto Contagem paga e o que recebe.",
+   "fonte": "Itatiaia",
+   "url": "https://www.itatiaia.com.br/politica/prefeito-de-contagem-ira-presidir-consorcio-de-saude-que-atende-5-milhoes-de-pessoas-em-mg/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2027-01-01",
+    "texto": "Comando do Icismep",
+    "url": "https://www.itatiaia.com.br/politica/prefeito-de-contagem-ira-presidir-consorcio-de-saude-que-atende-5-milhoes-de-pessoas-em-mg/"
+   }
+  ],
+  "previa": "1-6rs2sa"
+ },
+ {
+  "endereco": "volta-pela-fernao-dias-tem-faixa-fechada-em-camanducaia",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Volta pela Fernão Dias tem faixa fechada em Camanducaia",
+   "resumo": "O km 919 da BR-381, no Sul de Minas, funciona em uma só faixa por causa de obras da concessionária. A interdição vem de outubro, e a Polícia Rodoviária Federal fala em três a quatro meses até a liberação.",
+   "angulo": "Quem volta de São Paulo neste domingo deve contar com lentidão no trecho.",
+   "fonte": "Itatiaia",
+   "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/reveillon-prf-alerta-para-interdicoes-e-restricoes-em-tres-rodovias-federais-de-mg-veja-trechos/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1586gsd"
+ },
+ {
+  "endereco": "calor-segue-ate-amanha-e-a-chuva-pode-vir-no-domingo",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor segue até amanhã, e a chuva pode vir no domingo",
+   "resumo": "O alerta vermelho do Inmet termina no sábado à noite. No domingo, há previsão de pancadas na região metropolitana.",
+   "angulo": "A chuva pode trazer raios, vento forte e granizo. Em emergência, ligue 199, da Defesa Civil.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2027/1/1/chuva-deve-voltar-hoje-em-mg-veja-previsao-do-tempo-para-esta-sexta",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-gmp2m1"
  }
 ]
