@@ -1350,5 +1350,28 @@
   "edicao_de": "2027-01-02",
   "fatos": [],
   "previa": "1-16rpe7u"
+ },
+ {
+  "endereco": "sete-parques-abrem-hoje-e-amanha",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Sete parques abrem hoje e amanhã",
+   "resumo": "Voltam a funcionar Gentil Diniz, Ecológico do Eldorado, Ipês, Cataguás, Amendoeiras, Tropical e Sapucaias, fechados na quinta e na sexta. Nos CEUs da Ressaca e de Nova Contagem, só a quadra e a área de convivência ficam abertas.",
+   "angulo": "A Biblioteca Pública, a Casa de Cacos, as Casas Coloridas e outros espaços de cultura seguem fechados até amanhã, dia 3.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21303/3/sete-parques-de-contagem-reabrem-neste-sabado-e-domingo/",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Último dia de recesso da Biblioteca Pública e dos espaços de cultura. Sete parques abrem.",
+    "url": "https://www.diariodecontagem.com.br/Materia/21303/3/sete-parques-de-contagem-reabrem-neste-sabado-e-domingo/"
+   }
+  ],
+  "previa": "1-g9z8ev"
  }
 ]
