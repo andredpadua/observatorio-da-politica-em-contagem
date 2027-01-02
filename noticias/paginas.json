@@ -1085,6 +1085,12 @@
     "url": "https://www.diariodecontagem.com.br/Materia/21287/3/estacao-rio-nilo-fecha-quinta-feira-3112-e-nove-linhas-mudam-em-contagem/"
    },
    {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Reabertura prevista da Estação Rio Nilo.",
+    "url": "https://www.diariodecontagem.com.br/Materia/21287/3/estacao-rio-nilo-fecha-quinta-feira-3112-e-nove-linhas-mudam-em-contagem/"
+   },
+   {
     "tipo": "prefeitura",
     "data": "2026-12-30",
     "texto": "Estação Rio Nilo fechada",
@@ -1154,12 +1160,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 192,2 milhões em compras",
-   "resumo": "Foram 37 licitações e contratações de 12/11 a 1º/1. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
+   "resumo": "Foram 37 licitações e contratações de 13/11 a 2/1. A sinalização de ruas recapeadas, com teto de R$ 47,8 milhões, é a maior. O contrato de R$ 1,9 bilhão dos hospitais e UPAs é de 6/11 e já saiu do período.",
    "porque": "Boa parte é registro de preço: um teto, que pode não ser gasto inteiro.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18715508000131",
    "docs": [],
-   "data": "2027-01-01"
+   "data": "2027-01-02"
   },
   "fatos": [],
   "previa": "1-xb4uqz"
@@ -1273,5 +1279,76 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-hw9u4o"
+ },
+ {
+  "endereco": "gratuidade-de-domingo-inclui-o-metro-e-deixa-de-fora-o-onibus",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Gratuidade de domingo inclui o metrô e deixa de fora o ônibus municipal",
+   "resumo": "A lei estadual prevê viagem grátis no metrô e nos ônibus metropolitanos aos domingos e feriados nacionais. Nas linhas municipais, só se a Prefeitura fechar um acordo com o Estado. A data de início depende de regulamento.",
+   "angulo": "Por enquanto, a passagem é cobrada em todos. No dia 9, a tarifa metropolitana mais comum sobe de R$ 8,95 para R$ 9,65.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21296/3/contagem-tera-onibus-metropolitano-e-metro-de-graca-aos-domingos-e-feriados/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1frbpez"
+ },
+ {
+  "endereco": "moradores-cobram-fiscalizacao-contra-atalho-na-contramao",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Moradores cobram fiscalização contra atalho na contramão",
+   "resumo": "Motoristas entram na contramão em uma rotatória da cidade para cortar caminho, segundo quem mora perto. Uma motociclista de aplicativo diz que foi atingida por um ônibus nessa situação e registrou boletim de ocorrência.",
+   "angulo": "Os moradores pedem também nova sinalização. Denúncias com local, horário e placa podem ir para a Transcon e a Polícia Militar.",
+   "fonte": "Por Dentro de Tudo",
+   "url": "https://pordentrodetudo.com.br/contramao-vira-atalho-em-contagem-e-moradores-cobram-fiscalizacao-depois-de-acidente/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-8jruqv"
+ },
+ {
+  "endereco": "fernao-dias-tem-pico-de-volta-amanha-das-8h-as-17h",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fernão Dias tem pico de volta amanhã, das 8h às 17h",
+   "resumo": "A concessionária também espera estrada cheia na segunda, das 6h às 17h. Obras que fecham faixa param nos horários de maior movimento.",
+   "angulo": "O trecho de Contagem recebe quem volta do Sul de Minas e de São Paulo. O telefone da concessionária é 0800 283 0381.",
+   "fonte": "Lavras 24 Horas",
+   "url": "https://lavras24horas.com.br/portal/fernao-dias-deve-receber-mais-de-1-5-milhao-de-veiculos-no-ano-novo/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Pico da volta do feriado na Fernão Dias, das 8h às 17h. Na segunda, das 6h às 17h.",
+    "url": "https://lavras24horas.com.br/portal/fernao-dias-deve-receber-mais-de-1-5-milhao-de-veiculos-no-ano-novo/"
+   }
+  ],
+  "previa": "1-1fxn2e0"
+ },
+ {
+  "endereco": "grande-bh-pode-ter-ate-36c-e-chuva-fraca-hoje",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Grande BH pode ter até 36°C e chuva fraca hoje",
+   "resumo": "A umidade pode ficar perto de 20% em alguns pontos. A chuva prevista é de até 10 milímetros.",
+   "angulo": "O alerta de calor do Inmet em vigor hoje já não inclui Minas. Beber água e evitar o sol da tarde seguem valendo.",
+   "fonte": "Metrópoles",
+   "url": "https://www.metropoles.com/minas-gerais/mg-tera-sabado-de-calor-de-ate-40c-e-risco-de-tempestades",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-16rpe7u"
  }
 ]
